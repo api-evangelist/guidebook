@@ -64,5 +64,128 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Guidebook is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+Guidebook provides a campus and event app platform for higher education institutions, enabling schools to build custom mobile apps that foster community, streamline event management, and improve student engagement. The platform offers tools for event registration, campus tours, student affairs, admissions, and alumni outreach, all configurable without code. Guidebook helps universities create branded experiences, collect data, and enhance communication across campus life.
+
+**Areas:** Education · Mobile Apps · Campus · Event Management · Higher Ed
+
+## Guidebook on APIs.io
+
+Everything profiled for Guidebook is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/guidebook/](https://apis.io/providers/guidebook/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Guidebook API](https://apis.io/apis/guidebook/guidebook-api-2/) — Guidebook Open API provides REST endpoints for managing guides, sessions, locations, and other campus app resources.
+- [Guidebook API](https://apis.io/apis/guidebook/guidebook-api/) — Guidebook API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-03); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetOpenApiV11CustomListItemsCustomlistitemidResponse](https://apis.io/schemas/guidebook/guidebook-get-open-api-v11-custom-list-items-customlistitemid-response/)
+- [PatchOpenApiV11CustomListItemsCustomlistitemidResponse](https://apis.io/schemas/guidebook/guidebook-patch-open-api-v11-custom-list-items-customlistitemid-response/)
+- [PostOpenApiV11LinksRequest](https://apis.io/schemas/guidebook/guidebook-post-open-api-v11-links-request/)
+- [PostOpenApiV11LinksResponse](https://apis.io/schemas/guidebook/guidebook-post-open-api-v11-links-response/)
+- [PostOpenApiV11MenuItemsRequest](https://apis.io/schemas/guidebook/guidebook-post-open-api-v11-menu-items-request/)
+- [PostOpenApiV11SessionsRequest](https://apis.io/schemas/guidebook/guidebook-post-open-api-v11-sessions-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Guidebook Context](https://apis.io/jsonld/guidebook/guidebook-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Guidebook API Rules](https://apis.io/rules/guidebook/guidebook-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Guidebook Domain Security](https://apis.io/security/guidebook/guidebook-domain-security/)
+- [Guidebook Vulnerability Disclosure](https://apis.io/security/guidebook/guidebook-vulnerability-disclosure/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Guidebook Rate Limits](https://apis.io/rate-limits/guidebook/guidebook-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.guidebook.com/)
+- [Documentation](https://developer.guidebook.com/)
+- [Getting started](https://www.guidebook.com/tags/member-onboarding)
+- [Pricing](https://www.guidebook.com/pricing)
+- [Support](https://support.guidebook.com/en-us/)
+- [Changelog](https://www.guidebook.com/changelog)
+- [Blog](https://www.guidebook.com/blog)
+- [Security](https://www.guidebook.com/legal/security)
+- [Terms of service](https://www.guidebook.com/legal/terms)
+- [Privacy policy](https://www.guidebook.com/privacy)
+- [GitHub](https://github.com/Guidebook)
+- [Status](https://status.guidebook.com/)
+
+## API Evangelist rating
+
+**Kin Score 48.0** — developing · rubric 0.27.0 · scored 2026-12-03
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 45.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 47.4 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 31.6 |
+
+**Agent readiness 18.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 24.5** — Education & Research
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/guidebook/](https://apis.io/providers/guidebook/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Guidebook: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/guidebook/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
